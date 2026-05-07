@@ -268,25 +268,25 @@ export default function Home() {
           <div className="agents-grid">
             <div className="agent-card glass-panel">
               <div className="agent-image">
-                <Image src="/agent_1.png" alt="Agent Profile" fill style={{ objectFit: 'cover' }} />
+                <Image src="/otoya.jpg" alt="Agent Profile" fill style={{ objectFit: 'cover' }} />
               </div>
               <div className="agent-details text-center">
-                <h3>James Rutherford</h3>
+                <h3>Otoya Maleawja</h3>
                 <p>Senior Luxury Broker</p>
                 <div className="agent-contact">
-                  <span>✉️ james@aura.com</span>
+                  <span>✉️ otoya@aura.com</span>
                 </div>
               </div>
             </div>
             <div className="agent-card glass-panel">
               <div className="agent-image">
-                <Image src="/agent_1.png" alt="Agent Profile" fill style={{ objectFit: 'cover', filter: 'grayscale(30%) sepia(20%)' }} />
+                <Image src="/aunja.jpg" alt="Agent Profile" fill style={{ objectFit: 'cover', filter: 'grayscale(30%) sepia(20%)' }} />
               </div>
               <div className="agent-details text-center">
-                <h3>Elena Martinez</h3>
+                <h3>aun eangja</h3>
                 <p>Investment Specialist</p>
                 <div className="agent-contact">
-                  <span>✉️ elena@aura.com</span>
+                  <span>✉️ aunnaja@aura.com</span>
                 </div>
               </div>
             </div>
